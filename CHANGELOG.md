@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.10.0](https://github.com/openeuropa/oe_time_caching/tree/1.10.0) (2026-12-10)
+
+[Full Changelog](https://github.com/openeuropa/oe_time_caching/compare/1.9.0...1.10.0)
+
+**Merged pull requests:**
+
+- EWPP-7709: Bump nesbot/carbon. [\#39](https://github.com/openeuropa/oe_time_caching/pull/39) ([hernani](https://github.com/hernani))
+- EWPP-6988: Trigger pipeline. [\#37](https://github.com/openeuropa/oe_time_caching/pull/37) ([nagyad](https://github.com/nagyad))
+- EWPP-6339: Cache docker images for GitHub actions. [\#35](https://github.com/openeuropa/oe_time_caching/pull/35) ([nagyad](https://github.com/nagyad))
+- EWPP-6261: Bump composer/installers to 2.x. [\#34](https://github.com/openeuropa/oe_time_caching/pull/34) ([nagyad](https://github.com/nagyad))
+
 ## [1.9.0](https://github.com/openeuropa/oe_time_caching/tree/1.9.0) (2025-09-08)
 
 [Full Changelog](https://github.com/openeuropa/oe_time_caching/compare/1.8.0...1.9.0)
